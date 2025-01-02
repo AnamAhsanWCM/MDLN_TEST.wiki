@@ -1,0 +1,1 @@
+February’s Learning Session featured presentations from Mathematica’s Dr. Carol Irvin and Ms. Ellen Singer
