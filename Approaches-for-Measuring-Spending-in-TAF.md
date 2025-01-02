@@ -23,10 +23,15 @@ When benchmarked expenditures from TAF data are compared to CMS-64, from 2018-20
 * Medicaid FFS Equivalent Amount (MDCD_FFS_EQUIV_AMT) – This variable is supposed to be what the managed care company would have paid in an encounter claim had it been FFS.
 
 ## TAF Claim Types 
+
 1: A Fee-For-Service Medicaid or Medicaid-expansion CHIP Claim
+
 2: Medicaid or Medicaid-expansion CHIP Capitated Payment
+
 3: Medicaid or Medicaid-expansion CHIP Managed Care Encounter (a.k.a. “Dummy”) record that simulates a bill for a service rendered to a patient covered under some form of Capitation Plan. This includes billing records submitted by providers to non-state entities (e.g., MCOs, health plans) for which the State has no financial liability since the at riskentity has already received a capitated payment from the State.
+
 4: Medicaid or Medicaid-expansion CHIP Service Tracking Claim
+
 5: Medicaid or Medicaid-expansion CHIP Supplemental Payment (above capitation fee or above negotiated rate) (e.g., FQHC additional reimbursement)
 * A: Separate CHIP (Title XXI) claim: A Fee-for-Service Claim
 * B: Separate CHIP (Title XXI) claim: Capitated Payment
