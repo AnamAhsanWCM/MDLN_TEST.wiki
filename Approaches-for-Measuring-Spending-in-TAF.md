@@ -22,11 +22,23 @@ When benchmarked expenditures from TAF data are compared to CMS-64, from 2018-20
 * Payment Level Indicator (PYMT_LVL_IND) – Ms. Singer’s team at Mathematica has used this variable quite a bit; it indicated whether a claim is paid at the header or line level.
 * Medicaid FFS Equivalent Amount (MDCD_FFS_EQUIV_AMT) – This variable is supposed to be what the managed care company would have paid in an encounter claim had it been FFS.
 
-![](file:///Users/ana4033/Documents/Claims.png)
---
-1: A Fee-For-Service Medicaid or Medicaid-expansion CHIP Claim2: Medicaid or Medicaid-expansion CHIP Capitated Payment3: Medicaid or Medicaid-expansion CHIP Managed Care Encounter (a.k.a. “Dummy”) record that simulates a bill for a service rendered to a patient covered under some form of Capitation Plan. This includes billing records submitted by providers to non-state entities (e.g., MCOs, health plans) for which the State has no financial liability since the at riskentity has already received a capitated payment from the State.4: Medicaid or Medicaid-expansion CHIP Service Tracking Claim5: Medicaid or Medicaid-expansion CHIP Supplemental Payment (above capitation fee or above negotiated rate) (e.g., FQHC additional reimbursement)A: Separate CHIP (Title XXI) claim: A Fee-for-Service ClaimB: Separate CHIP (Title XXI) claim: Capitated PaymentC: Separate CHIP (Title XXI) encounter record that simulates a bill for a service or items rendered to a patient covered under some form of Capitation Plan. This includes billing records submitted by providers to non-State entities (e.g., MCO’s, health plans) for which a state has no financial liability as the at-risk entity has already received a capitated payment from the stateD: Separate CHIP (Title XXI) Service Tracking ClaimE: Separate CHIP (Title XXI) claim for a supplemental payment (above capitation fee or above negotiated rate) (e.g., FQHC additional reimbursement)U: Other FFS claimV: Other Capitated PaymentW: Other Managed Care EncounterX: Non-Medicaid/CHIP service tracking claimsY: Other Supplemental PaymentSee “NULL Conditions” for situations where value can be NULL.
-
-</div>
+## TAF Claim Types 
+1: A Fee-For-Service Medicaid or Medicaid-expansion CHIP Claim
+2: Medicaid or Medicaid-expansion CHIP Capitated Payment
+3: Medicaid or Medicaid-expansion CHIP Managed Care Encounter (a.k.a. “Dummy”) record that simulates a bill for a service rendered to a patient covered under some form of Capitation Plan. This includes billing records submitted by providers to non-state entities (e.g., MCOs, health plans) for which the State has no financial liability since the at riskentity has already received a capitated payment from the State.
+4: Medicaid or Medicaid-expansion CHIP Service Tracking Claim
+5: Medicaid or Medicaid-expansion CHIP Supplemental Payment (above capitation fee or above negotiated rate) (e.g., FQHC additional reimbursement)
+* A: Separate CHIP (Title XXI) claim: A Fee-for-Service Claim
+* B: Separate CHIP (Title XXI) claim: Capitated Payment
+* C: Separate CHIP (Title XXI) encounter record that simulates a bill for a service or items rendered to a patient covered under some form of Capitation Plan. This includes billing records submitted by providers to non-State entities (e.g., MCO’s, health plans) for which a state has no financial liability as the at-risk entity has already received a capitated payment from the state
+* D: Separate CHIP (Title XXI) Service Tracking Claim
+* E: Separate CHIP (Title XXI) claim for a supplemental payment (above capitation fee or above negotiated rate) (e.g., FQHC additional reimbursement)
+* U: Other FFS claim
+* V: Other Capitated Payment
+* W: Other Managed Care Encounter
+* X: Non-Medicaid/CHIP service tracking claims
+* Y: Other Supplemental Payment
+See “NULL Conditions” for situations where value can be NULL.
 
 # Types of Medicaid Payments: Managed Care Companies and Providers
 
