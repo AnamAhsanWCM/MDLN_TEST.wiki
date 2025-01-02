@@ -66,7 +66,11 @@ Mathematica advises using a hierarchy:
 
 # The Difference Between FASC and Title 19 Code
 
-FASC relies on procedure codes and other pieces of information that providers put on their bills.
-Title 19 code, however, is something that the state populates onto the claims and are the categories that states report to form CMS-64 to determine FMAP. How the states decide what is a clinic claim and what is not varies by state.
+Federally assigned service category is based on T-MSIS claim information like claim type, bill type, and CPT/HCPCS codes​
 
-Title 19 does a good job of linking with how states submit information on CMS-64, making it a good data element to use when benchmarking against CMS-64
+* Created by the TAF production process​
+* Use FASC for consistency across states​
+
+XIX_SRVC_CTGRY_CD are the categories that states report to form CMS64 that helps the federal government determine FMAP ​ 
+* Reported by states​
+* Use when benchmarking against CMS64
